@@ -50,7 +50,7 @@ The dataset contains information about Netflix content, including:
 
 ## Conclusion
 This project demonstrates SQL-based data analysis, including:
-* Data exploration
+* Data Exploration
 * Aggregation using `GROUP BY`
 * Filtering and sorting
 * Extracting meaningful insights from structured data
