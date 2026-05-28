@@ -10,7 +10,7 @@ This project analyzes a Netflix dataset using SQL to uncover insights about cont
 
 ## Dataset Description
 The dataset contains information about Netflix content, including:
-* Show ID
+* ShowID
 * Type (Movie / TV Show)
 * Title
 * Director & Cast
